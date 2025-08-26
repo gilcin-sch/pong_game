@@ -2,6 +2,8 @@
 
 Este é um jogo de Pong simples implementado em Go utilizando a biblioteca Ebiten.
 
+<img width="802" height="630" alt="image" src="https://github.com/user-attachments/assets/a37574d7-aaf5-4a0c-b40b-3b61705cac8e" />
+
 ## Como Executar
 
 1.  Certifique-se de ter o Go instalado.
@@ -28,3 +30,4 @@ Este é um jogo de Pong simples implementado em Go utilizando a biblioteca Ebite
 ## Dependências
 
 *   [Ebiten](https://github.com/hajimehoshi/ebiten)
+
